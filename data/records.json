@@ -1,0 +1,346 @@
+{
+ "0-0": {
+  "issue": "Housing",
+  "party": "Labor",
+  "checked": null,
+  "items": [
+   {
+    "t": "Law",
+    "x": "Treasury Laws Amendment (Tax Reform No. 1) Bill 2026, passed 25 June 2026: replaces the 50% capital gains discount and ends negative gearing for established properties."
+   },
+   {
+    "t": "Law",
+    "x": "Help to Buy shared equity scheme and Housing Australia Future Fund, both legislated (the fund after a Greens deal)."
+   }
+  ]
+ },
+ "0-1": {
+  "issue": "Housing",
+  "party": "Liberal / Nationals",
+  "checked": null,
+  "items": [
+   {
+    "t": "Pledge",
+    "x": "Axe Labor’s capital gains, trust and negative gearing changes; cap migration below homes completed; $5 billion housing infrastructure fund; cut building red tape (Our Plan, Oct 2026)."
+   },
+   {
+    "t": "Vote",
+    "x": "Tried to delay and opposed Tax Reform No. 1 in June 2026."
+   }
+  ]
+ },
+ "0-2": {
+  "issue": "Housing",
+  "party": "Greens",
+  "checked": null,
+  "items": [
+   {
+    "t": "Vote",
+    "x": "Backed Tax Reform No. 1 on 23 June 2026 after winning amendments."
+   },
+   {
+    "t": "Bill",
+    "x": "Rent control bills with a rent freeze then a 2% cap in NSW (Oct 2026) and Victoria (Apr 2026), plus a national rent freeze call."
+   }
+  ]
+ },
+ "0-3": {
+  "issue": "Housing",
+  "party": "One Nation",
+  "checked": null,
+  "items": [
+   {
+    "t": "Policy",
+    "x": "Suspend GST on building materials for new homes and ban non-residents and non-citizens from buying property."
+   }
+  ]
+ },
+ "1-0": {
+  "issue": "Migration",
+  "party": "Labor",
+  "checked": null,
+  "items": [
+   {
+    "t": "Law",
+    "x": "Migration laws passed in 2024 with Liberal support. Planning levels: net overseas migration 245,000 in 2026-27 and 225,000 after, with a 295,000 student cap for 2026."
+   }
+  ]
+ },
+ "1-1": {
+  "issue": "Migration",
+  "party": "Liberal / Nationals",
+  "checked": null,
+  "items": [
+   {
+    "t": "Pledge",
+    "x": "Net overseas migration of 100,000 a year for two years, rising to about 160,000 by year four, capped below homes completed; around 650,000 fewer temporary visa holders over four years."
+   },
+   {
+    "t": "Motion",
+    "x": "House motion on migration standards, 26 October 2026."
+   }
+  ]
+ },
+ "1-2": {
+  "issue": "Migration",
+  "party": "Greens",
+  "checked": null,
+  "items": [
+   {
+    "t": "Note",
+    "x": "No numerical migration target found. Greens campaigning centres on housing, renters and services."
+   }
+  ]
+ },
+ "1-3": {
+  "issue": "Migration",
+  "party": "One Nation",
+  "checked": null,
+  "items": [
+   {
+    "t": "Pledge",
+    "x": "Net-negative migration for three years by cutting about 750,000 temporary visas, then a 130,000 cap; scrap parent visas and cut the refugee intake; cap main student visa grants at 100,000 (Sept to Nov 2026)."
+   }
+  ]
+ },
+ "2-0": {
+  "issue": "Energy and climate",
+  "party": "Labor",
+  "checked": null,
+  "items": [
+   {
+    "t": "Law",
+    "x": "2026-27 Budget: $14.8 billion fuel and energy security package and household battery support."
+   },
+   {
+    "t": "Deal",
+    "x": "Gas reservation deal with the Liberals (Nov 2026)."
+   }
+  ]
+ },
+ "2-1": {
+  "issue": "Energy and climate",
+  "party": "Liberal / Nationals",
+  "checked": null,
+  "items": [
+   {
+    "t": "Bill",
+    "x": "Scrap Net Zero (Cheaper Energy) Bill 2026, a private member’s bill introduced 23 November 2026. Shadow energy minister Dan Tehan said a Taylor government would bring it forward within 30 days of taking office."
+   },
+   {
+    "t": "Deal",
+    "x": "Gas reservation deal with Labor (Nov 2026)."
+   }
+  ]
+ },
+ "2-2": {
+  "issue": "Energy and climate",
+  "party": "Greens",
+  "checked": null,
+  "items": [
+   {
+    "t": "Vote",
+    "x": "Forced Senate votes on a minimum 25% gas export tax (Aug 2026) and won a Senate select committee on gas taxation (Mar 2026)."
+   },
+   {
+    "t": "Policy",
+    "x": "No new coal and gas projects."
+   }
+  ]
+ },
+ "2-3": {
+  "issue": "Energy and climate",
+  "party": "One Nation",
+  "checked": null,
+  "items": [
+   {
+    "t": "Policy",
+    "x": "Scrap net zero, leave the Paris Agreement, end renewable subsidies including Clean Energy Finance Corporation funding, and back coal, gas and nuclear (Press Club, June 2026)."
+   }
+  ]
+ },
+ "3-0": {
+  "issue": "Tax",
+  "party": "Labor",
+  "checked": null,
+  "items": [
+   {
+    "t": "Law",
+    "x": "Tax Reform No. 1 (25 June 2026) also delivers the $1,000 instant deduction and $250 Working Australians Tax Offset. A second tranche (19 Aug 2026) makes the $20,000 small business instant asset write-off permanent. Super reforms passed 10 March 2026."
+   }
+  ]
+ },
+ "3-1": {
+  "issue": "Tax",
+  "party": "Liberal / Nationals",
+  "checked": null,
+  "items": [
+   {
+    "t": "Pledge",
+    "x": "Axe Labor’s capital gains, 30% trust minimum tax and negative gearing changes; Tax Back Guarantee (Our Plan, Oct 2026)."
+   }
+  ]
+ },
+ "3-2": {
+  "issue": "Tax",
+  "party": "Greens",
+  "checked": null,
+  "items": [
+   {
+    "t": "Vote",
+    "x": "Supported Tax Reform No. 1 with amendments (23 June 2026)."
+   },
+   {
+    "t": "Policy",
+    "x": "Tax big corporations and billionaires; minimum 25% gas export tax."
+   }
+  ]
+ },
+ "3-3": {
+  "issue": "Tax",
+  "party": "One Nation",
+  "checked": null,
+  "items": [
+   {
+    "t": "Policy",
+    "x": "Tax system overhaul and review before the next election; unlimited work for pensioners, veterans and students without losing benefits (June 2026)."
+   }
+  ]
+ },
+ "4-0": {
+  "issue": "Cost of living",
+  "party": "Labor",
+  "checked": null,
+  "items": [
+   {
+    "t": "Pledge",
+    "x": "Outlaw supermarket price gouging with heavy fines (2025 election promise)."
+   },
+   {
+    "t": "Law",
+    "x": "$250 offset and $1,000 deduction legislated June 2026."
+   }
+  ]
+ },
+ "4-1": {
+  "issue": "Cost of living",
+  "party": "Liberal / Nationals",
+  "checked": null,
+  "items": [
+   {
+    "t": "Pledge",
+    "x": "Cheaper power by scrapping net zero, plus the Tax Back Guarantee."
+   }
+  ]
+ },
+ "4-2": {
+  "issue": "Cost of living",
+  "party": "Greens",
+  "checked": null,
+  "items": [
+   {
+    "t": "Policy",
+    "x": "Make price gouging illegal, break up the supermarket duopoly, freeze rents and regulate banks."
+   }
+  ]
+ },
+ "4-3": {
+  "issue": "Cost of living",
+  "party": "One Nation",
+  "checked": null,
+  "items": [
+   {
+    "t": "Bill",
+    "x": "Treasury Laws Amendment (Fuel Excise Relief) Bill 2026, Senate second reading 31 March 2026. One Nation says its fuel excise cut became government policy."
+   }
+  ]
+ },
+ "5-0": {
+  "issue": "Health",
+  "party": "Labor",
+  "checked": null,
+  "items": [
+   {
+    "t": "Pledge",
+    "x": "$8.5 billion Medicare boost, nine in 10 GP visits free by 2030 and a $25 PBS cap (2025 election commitments)."
+   }
+  ]
+ },
+ "5-1": {
+  "issue": "Health",
+  "party": "Liberal / Nationals",
+  "checked": null,
+  "items": [
+   {
+    "t": "Statement",
+    "x": "Called on Labor to scrap its cut to the private health rebate for seniors (2026)."
+   }
+  ]
+ },
+ "5-2": {
+  "issue": "Health",
+  "party": "Greens",
+  "checked": null,
+  "items": [
+   {
+    "t": "Bill",
+    "x": "National Health Amendment (Cheaper Medicines) Bill 2026, Senate second reading 26 Nov 2026. Policy: dental and mental health into Medicare and free GP visits."
+   }
+  ]
+ },
+ "5-3": {
+  "issue": "Health",
+  "party": "One Nation",
+  "checked": null,
+  "items": [
+   {
+    "t": "Note",
+    "x": "No detailed health policy found. Check One Nation’s policy library."
+   }
+  ]
+ },
+ "6-0": {
+  "issue": "Education",
+  "party": "Labor",
+  "checked": null,
+  "items": [
+   {
+    "t": "Pledge",
+    "x": "Student debt relief and fee-free TAFE."
+   }
+  ]
+ },
+ "6-1": {
+  "issue": "Education",
+  "party": "Liberal / Nationals",
+  "checked": null,
+  "items": [
+   {
+    "t": "Note",
+    "x": "No separate education funding plan found. The migration plan covers skilled visas."
+   }
+  ]
+ },
+ "6-2": {
+  "issue": "Education",
+  "party": "Greens",
+  "checked": null,
+  "items": [
+   {
+    "t": "Vote",
+    "x": "A Greens bill to halve the cost of an arts degree was voted down by Labor (mid-2026). Policy: free university and TAFE and wipe all student debt."
+   }
+  ]
+ },
+ "6-3": {
+  "issue": "Education",
+  "party": "One Nation",
+  "checked": null,
+  "items": [
+   {
+    "t": "Pledge",
+    "x": "Cap main student visa grants at 100,000 a year for three years, with a new visa for high-value postgraduate study (Sept 2026)."
+   }
+  ]
+ }
+}
